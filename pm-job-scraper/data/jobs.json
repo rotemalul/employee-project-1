@@ -1,6 +1,6 @@
 {
   "count": 40,
-  "generated_at": "2026-11-29T13:55:19+00:00",
+  "generated_at": "2026-11-29T21:05:12+00:00",
   "jobs": [
     {
       "company": "Aidoc",
@@ -137,7 +137,7 @@
     {
       "company": "JFrog",
       "first_seen": "2026-11-29",
-      "is_new": true,
+      "is_new": false,
       "job_id": "greenhouse:jfrog:8427429",
       "location": "Tel Aviv, Israel",
       "posted_at": "2026-11-29",
@@ -224,7 +224,7 @@
       "is_new": false,
       "job_id": "comeet:319F7D319C641BE11BE131963231915AF:AC.478",
       "location": "Israel",
-      "posted_at": "2026-11-27",
+      "posted_at": "2026-11-29",
       "source": "comeet",
       "title": "Product Manager – Unattended Retail",
       "track": "hightech",
@@ -248,7 +248,7 @@
       "is_new": false,
       "job_id": "comeet:63A255C63A63A18E831D063A31D063A1F22:2B.47D",
       "location": "Tel-Aviv",
-      "posted_at": "2026-11-28",
+      "posted_at": "2026-11-29",
       "source": "comeet",
       "title": "Marketing Automation & GTM Specialist",
       "track": "enterprise",
@@ -483,5 +483,5 @@
       "url": "https://www.comeet.com/jobs/wiliot/F6.003/senior-product-manager/25.575"
     }
   ],
-  "new_count": 1
+  "new_count": 0
 }
