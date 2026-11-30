@@ -502,7 +502,7 @@
       "description": "פלטפורמת DevOps לניהול והפצת תוכנה (Artifactory)",
       "error": false,
       "hq": "israel",
-      "jobs_count": 5,
+      "jobs_count": 4,
       "name": "JFrog",
       "track": "hightech"
     },
@@ -1366,6 +1366,6 @@
     }
   ],
   "count": 124,
-  "generated_at": "2026-11-29T21:05:12+00:00",
+  "generated_at": "2026-11-30T16:27:43+00:00",
   "scanned_count": 93
 }
