@@ -359,7 +359,7 @@
       "description": "מסחר חוצה-גבולות לחנויות eCommerce",
       "error": false,
       "hq": "israel",
-      "jobs_count": 3,
+      "jobs_count": 0,
       "name": "Global-e",
       "track": "hightech"
     },
@@ -997,7 +997,7 @@
       "description": "תוכנת ארגון לחוויית לקוח ומרכזי שירות",
       "error": false,
       "hq": "israel",
-      "jobs_count": 1,
+      "jobs_count": 2,
       "name": "NICE",
       "track": "hightech"
     },
@@ -1019,7 +1019,7 @@
       "description": "הקלטת פודקאסטים ווידאו באיכות סטודיו",
       "error": false,
       "hq": "israel",
-      "jobs_count": 1,
+      "jobs_count": 0,
       "name": "Riverside",
       "track": "hightech"
     },
@@ -1215,9 +1215,9 @@
       "careers_url": "https://www.autodesk.com/careers/overview",
       "category": "multinational",
       "description": "מרכז פיתוח בתל אביב",
-      "error": false,
+      "error": true,
       "hq": "multinational",
-      "jobs_count": 1,
+      "jobs_count": 0,
       "name": "Autodesk Israel",
       "track": "hightech"
     },
@@ -1366,6 +1366,6 @@
     }
   ],
   "count": 124,
-  "generated_at": "2026-12-01T03:28:04+00:00",
+  "generated_at": "2026-12-01T23:22:40+00:00",
   "scanned_count": 93
 }
