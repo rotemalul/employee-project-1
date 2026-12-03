@@ -1,6 +1,6 @@
 {
-  "count": 33,
-  "generated_at": "2026-12-02T11:31:03+00:00",
+  "count": 34,
+  "generated_at": "2026-12-03T04:30:56+00:00",
   "jobs": [
     {
       "company": "Aidoc",
@@ -135,6 +135,18 @@
       "url": "https://join.jfrog.com/job/?job=8104833&gh_jid=8104833"
     },
     {
+      "company": "JFrog",
+      "first_seen": "2026-09-06",
+      "is_new": false,
+      "job_id": "greenhouse:jfrog:8169233",
+      "location": "Tel Aviv/ Netanya, Israel",
+      "posted_at": "2026-12-02",
+      "source": "greenhouse",
+      "title": "Senior Product Manager - Business Applications",
+      "track": "hightech",
+      "url": "https://join.jfrog.com/job/?job=8169233&gh_jid=8169233"
+    },
+    {
       "company": "Kaltura",
       "first_seen": "2026-06-24",
       "is_new": false,
@@ -164,7 +176,7 @@
       "is_new": false,
       "job_id": "comeet:319F7D319C641BE11BE131963231915AF:AC.478",
       "location": "Israel",
-      "posted_at": "2026-12-02",
+      "posted_at": "2026-12-03",
       "source": "comeet",
       "title": "Product Manager – Unattended Retail",
       "track": "hightech",
@@ -284,9 +296,9 @@
       "is_new": false,
       "job_id": "greenhouse:payoneer:8382958",
       "location": "Herzliya, Tel Aviv District, Israel",
-      "posted_at": "2026-12-01",
+      "posted_at": "2026-12-02",
       "source": "greenhouse",
-      "title": "Senior Product Manager - Security (replacement)",
+      "title": "Senior Product Manager - Security - Temp position",
       "track": "hightech",
       "url": "https://www.payoneer.com/careers/position/8382958/?gh_jid=8382958"
     },
