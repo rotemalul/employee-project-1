@@ -808,7 +808,7 @@
       "careers_url": "https://www.sciplay.com/careers/",
       "category": "gaming",
       "description": "משחקי קזינו חברתיים למובייל",
-      "error": false,
+      "error": true,
       "hq": "israel",
       "jobs_count": 0,
       "name": "SciPlay",
@@ -1138,7 +1138,7 @@
       "careers_url": "https://careers.salesforce.com/en/jobs/",
       "category": "multinational",
       "description": "מרכז פיתוח בתל אביב",
-      "error": true,
+      "error": false,
       "hq": "multinational",
       "jobs_count": 0,
       "name": "Salesforce Israel",
@@ -1226,7 +1226,7 @@
       "careers_url": "https://www.qualcomm.com/company/careers",
       "category": "multinational",
       "description": "מרכזי פיתוח שבבים בישראל",
-      "error": true,
+      "error": false,
       "hq": "multinational",
       "jobs_count": 0,
       "name": "Qualcomm Israel",
@@ -1366,6 +1366,6 @@
     }
   ],
   "count": 124,
-  "generated_at": "2026-12-04T21:19:02+00:00",
+  "generated_at": "2026-12-05T13:58:19+00:00",
   "scanned_count": 93
 }
