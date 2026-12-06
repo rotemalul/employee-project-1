@@ -13,6 +13,48 @@
         "workday": 12
       },
       "companies": 124,
+      "duration_sec": 61,
+      "error_companies": [
+        "Autodesk Israel",
+        "Broadcom / VMware Israel",
+        "Dell Technologies Israel",
+        "General Motors Israel",
+        "Hailo",
+        "Innovid",
+        "Intel Israel",
+        "Nvidia Israel",
+        "Papaya Global",
+        "PayBox",
+        "PayPal Israel",
+        "Philips Israel",
+        "REE Automotive",
+        "Red Hat Israel",
+        "SQream",
+        "SciPlay",
+        "Tabnine",
+        "Unity (ironSource)",
+        "eToro"
+      ],
+      "errors": 19,
+      "finished_at": "2026-12-06T21:02:32+00:00",
+      "jobs": 36,
+      "new": 1,
+      "scanned": 93,
+      "status": "partial"
+    },
+    {
+      "ats": {
+        "ashby": 2,
+        "comeet": 45,
+        "greenhouse": 26,
+        "lever": 2,
+        "recruitee": 1,
+        "smartrecruiters": 3,
+        "unknown": 31,
+        "workable": 2,
+        "workday": 12
+      },
+      "companies": 124,
       "duration_sec": 119,
       "error_companies": [
         "Autodesk Israel",
@@ -1700,40 +1742,7 @@
       "new": 1,
       "scanned": 93,
       "status": "partial"
-    },
-    {
-      "ats": {
-        "ashby": 2,
-        "comeet": 45,
-        "greenhouse": 26,
-        "lever": 2,
-        "recruitee": 1,
-        "smartrecruiters": 3,
-        "unknown": 31,
-        "workable": 2,
-        "workday": 12
-      },
-      "companies": 124,
-      "duration_sec": 149,
-      "error_companies": [
-        "Dell Technologies Israel",
-        "Hailo",
-        "Innovid",
-        "Papaya Global",
-        "PayBox",
-        "REE Automotive",
-        "SQream",
-        "Tabnine",
-        "Unity (ironSource)",
-        "eToro"
-      ],
-      "errors": 10,
-      "finished_at": "2026-11-15T19:15:04+00:00",
-      "jobs": 49,
-      "new": 0,
-      "scanned": 93,
-      "status": "partial"
     }
   ],
-  "updated_at": "2026-12-06T14:07:18+00:00"
+  "updated_at": "2026-12-06T21:02:32+00:00"
 }
