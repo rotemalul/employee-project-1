@@ -1,6 +1,6 @@
 {
   "count": 35,
-  "generated_at": "2026-12-05T21:04:04+00:00",
+  "generated_at": "2026-12-06T14:07:18+00:00",
   "jobs": [
     {
       "company": "Aidoc",
@@ -212,7 +212,7 @@
       "is_new": false,
       "job_id": "comeet:63A255C63A63A18E831D063A31D063A1F22:2B.47D",
       "location": "Tel-Aviv",
-      "posted_at": "2026-12-04",
+      "posted_at": "2026-12-06",
       "source": "comeet",
       "title": "Marketing Automation & GTM Specialist",
       "track": "enterprise",
@@ -224,7 +224,7 @@
       "is_new": false,
       "job_id": "comeet:63A255C63A63A18E831D063A31D063A1F22:1F.27D",
       "location": "Tel-Aviv",
-      "posted_at": "2026-12-05",
+      "posted_at": "2026-12-06",
       "source": "comeet",
       "title": "Product Manager",
       "track": "enterprise",
@@ -328,18 +328,6 @@
     },
     {
       "company": "Similarweb",
-      "first_seen": "2026-10-06",
-      "is_new": false,
-      "job_id": "greenhouse:similarweb:8258464",
-      "location": "Tel Aviv, Israel",
-      "posted_at": "2026-10-14",
-      "source": "greenhouse",
-      "title": "Director of Product Management -Sales Intelligence",
-      "track": "hightech",
-      "url": "https://job-boards.greenhouse.io/similarweb/jobs/8258464"
-    },
-    {
-      "company": "Similarweb",
       "first_seen": "2026-10-12",
       "is_new": false,
       "job_id": "greenhouse:similarweb:8273657",
@@ -364,15 +352,15 @@
     },
     {
       "company": "Taboola",
-      "first_seen": "2026-10-19",
-      "is_new": false,
-      "job_id": "greenhouse:taboola:8278521",
+      "first_seen": "2026-12-06",
+      "is_new": true,
+      "job_id": "greenhouse:taboola:8414090",
       "location": "Tel Aviv, Israel",
-      "posted_at": "2026-10-19",
+      "posted_at": "2026-12-06",
       "source": "greenhouse",
-      "title": "Senior Product Manager",
+      "title": "Head of Product -Taboola News",
       "track": "hightech",
-      "url": "https://www.taboola.com/careers/job/8278521?gh_jid=8278521"
+      "url": "https://www.taboola.com/careers/job/8414090?gh_jid=8414090"
     },
     {
       "company": "Taboola",
@@ -385,6 +373,18 @@
       "title": "Senior Product Manager",
       "track": "hightech",
       "url": "https://www.taboola.com/careers/job/8273430?gh_jid=8273430"
+    },
+    {
+      "company": "Taboola",
+      "first_seen": "2026-10-19",
+      "is_new": false,
+      "job_id": "greenhouse:taboola:8278521",
+      "location": "Tel Aviv, Israel",
+      "posted_at": "2026-12-06",
+      "source": "greenhouse",
+      "title": "Senior Product Manager",
+      "track": "hightech",
+      "url": "https://www.taboola.com/careers/job/8278521?gh_jid=8278521"
     },
     {
       "company": "VAST Data",
@@ -416,12 +416,12 @@
       "is_new": false,
       "job_id": "comeet:6F329B2DE6379829B229B2037983E8B3E8B:25.575",
       "location": "Israel - Tel Aviv",
-      "posted_at": "2026-12-03",
+      "posted_at": "2026-12-06",
       "source": "comeet",
       "title": "Senior Product Manager",
       "track": "hightech",
       "url": "https://www.comeet.com/jobs/wiliot/F6.003/senior-product-manager/25.575"
     }
   ],
-  "new_count": 0
+  "new_count": 1
 }
