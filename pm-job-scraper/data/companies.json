@@ -711,7 +711,7 @@
       "description": "מיפוי מערכת החיסון באמצעות AI לפיתוח תרופות",
       "error": false,
       "hq": "israel",
-      "jobs_count": 0,
+      "jobs_count": 1,
       "name": "Immunai",
       "track": "hightech"
     },
@@ -1215,9 +1215,9 @@
       "careers_url": "https://www.autodesk.com/careers/overview",
       "category": "multinational",
       "description": "מרכז פיתוח בתל אביב",
-      "error": true,
+      "error": false,
       "hq": "multinational",
-      "jobs_count": 0,
+      "jobs_count": 1,
       "name": "Autodesk Israel",
       "track": "hightech"
     },
@@ -1366,6 +1366,6 @@
     }
   ],
   "count": 124,
-  "generated_at": "2026-12-06T21:02:32+00:00",
+  "generated_at": "2026-12-07T16:34:49+00:00",
   "scanned_count": 93
 }

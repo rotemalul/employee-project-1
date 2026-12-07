@@ -1,6 +1,6 @@
 {
-  "count": 36,
-  "generated_at": "2026-12-06T21:02:32+00:00",
+  "count": 38,
+  "generated_at": "2026-12-07T16:34:49+00:00",
   "jobs": [
     {
       "company": "Aidoc",
@@ -25,6 +25,18 @@
       "title": "Senior Product Manager",
       "track": "hightech",
       "url": "https://careers.appsflyer.com/jobs/position/8938973002?gh_jid=8938973002"
+    },
+    {
+      "company": "Autodesk Israel",
+      "first_seen": "2026-09-30",
+      "is_new": false,
+      "job_id": "workday:autodesk:/job/Tel-Aviv-ISR/Product-Manager--Contractor-for-6-months-_26WD101390-1",
+      "location": "Tel Aviv, ISR",
+      "posted_at": null,
+      "source": "workday",
+      "title": "Product Manager (Contractor for 6 months)",
+      "track": "hightech",
+      "url": "https://autodesk.wd1.myworkdayjobs.com/en-US/Ext/job/Tel-Aviv-ISR/Product-Manager--Contractor-for-6-months-_26WD101390-1"
     },
     {
       "company": "Coralogix",
@@ -89,7 +101,7 @@
     {
       "company": "Gong",
       "first_seen": "2026-12-06",
-      "is_new": true,
+      "is_new": false,
       "job_id": "greenhouse:gongio:4733618006",
       "location": "Tel Aviv",
       "posted_at": "2026-12-06",
@@ -97,6 +109,18 @@
       "title": "Senior Product Manager, Business Context ",
       "track": "hightech",
       "url": "https://job-boards.greenhouse.io/gongio/jobs/4733618006"
+    },
+    {
+      "company": "Immunai",
+      "first_seen": "2026-12-07",
+      "is_new": true,
+      "job_id": "comeet:7392B5615AB1CE42B5615AB328F039C81CE4:23.67A",
+      "location": "Ramat Gan",
+      "posted_at": "2026-12-07",
+      "source": "comeet",
+      "title": "Senior AI Product Manager",
+      "track": "hightech",
+      "url": "https://www.comeet.com/jobs/immunai/37.009/senior-ai-product-manager/23.67A"
     },
     {
       "company": "JFrog",
@@ -176,7 +200,7 @@
       "is_new": false,
       "job_id": "comeet:2EDEA12ED017688C7147B1A555DA2ED:63.D6B",
       "location": "Israel",
-      "posted_at": "2026-12-03",
+      "posted_at": "2026-12-07",
       "source": "comeet",
       "title": "Product Manager, Product-Led Growth",
       "track": "hightech",
@@ -200,7 +224,7 @@
       "is_new": false,
       "job_id": "comeet:319F7D319C641BE11BE131963231915AF:AC.478",
       "location": "Israel",
-      "posted_at": "2026-12-04",
+      "posted_at": "2026-12-07",
       "source": "comeet",
       "title": "Product Manager – Unattended Retail",
       "track": "hightech",
@@ -212,7 +236,7 @@
       "is_new": false,
       "job_id": "greenhouse:nice:5043955101",
       "location": "Israel - Raanana",
-      "posted_at": "2026-11-24",
+      "posted_at": "2026-12-07",
       "source": "greenhouse",
       "title": "Senior Product Manager",
       "track": "hightech",
@@ -224,7 +248,7 @@
       "is_new": false,
       "job_id": "comeet:63A255C63A63A18E831D063A31D063A1F22:2B.47D",
       "location": "Tel-Aviv",
-      "posted_at": "2026-12-06",
+      "posted_at": "2026-12-07",
       "source": "comeet",
       "title": "Marketing Automation & GTM Specialist",
       "track": "enterprise",
@@ -236,7 +260,7 @@
       "is_new": false,
       "job_id": "comeet:63A255C63A63A18E831D063A31D063A1F22:1F.27D",
       "location": "Tel-Aviv",
-      "posted_at": "2026-12-06",
+      "posted_at": "2026-12-07",
       "source": "comeet",
       "title": "Product Manager",
       "track": "enterprise",
@@ -428,7 +452,7 @@
       "is_new": false,
       "job_id": "comeet:6F329B2DE6379829B229B2037983E8B3E8B:25.575",
       "location": "Israel - Tel Aviv",
-      "posted_at": "2026-12-06",
+      "posted_at": "2026-12-07",
       "source": "comeet",
       "title": "Senior Product Manager",
       "track": "hightech",
