@@ -808,7 +808,7 @@
       "careers_url": "https://www.sciplay.com/careers/",
       "category": "gaming",
       "description": "משחקי קזינו חברתיים למובייל",
-      "error": false,
+      "error": true,
       "hq": "israel",
       "jobs_count": 0,
       "name": "SciPlay",
@@ -1366,6 +1366,6 @@
     }
   ],
   "count": 124,
-  "generated_at": "2026-12-11T21:38:48+00:00",
+  "generated_at": "2026-12-12T06:18:14+00:00",
   "scanned_count": 93
 }
