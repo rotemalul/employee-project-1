@@ -13,6 +13,47 @@
         "workday": 12
       },
       "companies": 124,
+      "duration_sec": 137,
+      "error_companies": [
+        "Broadcom / VMware Israel",
+        "Dell Technologies Israel",
+        "General Motors Israel",
+        "Hailo",
+        "Innovid",
+        "Intel Israel",
+        "Nvidia Israel",
+        "Papaya Global",
+        "PayBox",
+        "PayPal Israel",
+        "Philips Israel",
+        "REE Automotive",
+        "Red Hat Israel",
+        "SQream",
+        "SciPlay",
+        "Tabnine",
+        "Unity (ironSource)",
+        "eToro"
+      ],
+      "errors": 18,
+      "finished_at": "2026-12-13T19:41:19+00:00",
+      "jobs": 38,
+      "new": 0,
+      "scanned": 93,
+      "status": "partial"
+    },
+    {
+      "ats": {
+        "ashby": 2,
+        "comeet": 45,
+        "greenhouse": 26,
+        "lever": 2,
+        "recruitee": 1,
+        "smartrecruiters": 3,
+        "unknown": 31,
+        "workable": 2,
+        "workday": 12
+      },
+      "companies": 124,
       "duration_sec": 58,
       "error_companies": [
         "Autodesk Israel",
@@ -1674,51 +1715,7 @@
       "new": 0,
       "scanned": 93,
       "status": "partial"
-    },
-    {
-      "ats": {
-        "ashby": 2,
-        "comeet": 45,
-        "greenhouse": 26,
-        "lever": 2,
-        "recruitee": 1,
-        "smartrecruiters": 3,
-        "unknown": 31,
-        "workable": 2,
-        "workday": 12
-      },
-      "companies": 124,
-      "duration_sec": 109,
-      "error_companies": [
-        "Autodesk Israel",
-        "Broadcom / VMware Israel",
-        "Dell Technologies Israel",
-        "General Motors Israel",
-        "Hailo",
-        "Innovid",
-        "Intel Israel",
-        "Nvidia Israel",
-        "Papaya Global",
-        "PayBox",
-        "PayPal Israel",
-        "Philips Israel",
-        "Qualcomm Israel",
-        "REE Automotive",
-        "Red Hat Israel",
-        "SQream",
-        "Salesforce Israel",
-        "SciPlay",
-        "Tabnine",
-        "Unity (ironSource)",
-        "eToro"
-      ],
-      "errors": 21,
-      "finished_at": "2026-11-22T12:58:50+00:00",
-      "jobs": 47,
-      "new": 0,
-      "scanned": 93,
-      "status": "partial"
     }
   ],
-  "updated_at": "2026-12-13T05:00:07+00:00"
+  "updated_at": "2026-12-13T19:41:19+00:00"
 }
