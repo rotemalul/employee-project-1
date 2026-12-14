@@ -1215,7 +1215,7 @@
       "careers_url": "https://www.autodesk.com/careers/overview",
       "category": "multinational",
       "description": "מרכז פיתוח בתל אביב",
-      "error": false,
+      "error": true,
       "hq": "multinational",
       "jobs_count": 0,
       "name": "Autodesk Israel",
@@ -1366,6 +1366,6 @@
     }
   ],
   "count": 124,
-  "generated_at": "2026-12-13T19:41:19+00:00",
+  "generated_at": "2026-12-14T04:04:54+00:00",
   "scanned_count": 93
 }
