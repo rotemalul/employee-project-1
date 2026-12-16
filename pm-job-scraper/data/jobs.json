@@ -1,6 +1,6 @@
 {
   "count": 38,
-  "generated_at": "2026-12-15T10:29:35+00:00",
+  "generated_at": "2026-12-16T00:53:39+00:00",
   "jobs": [
     {
       "company": "Aidoc",
@@ -44,7 +44,7 @@
       "is_new": false,
       "job_id": "comeet:604241801E141E1460430200604604:85.F67",
       "location": "Ramat Gan, Israel",
-      "posted_at": "2026-12-13",
+      "posted_at": "2026-12-15",
       "source": "comeet",
       "title": "Senior Product Manager",
       "track": "hightech",
@@ -176,7 +176,7 @@
       "is_new": false,
       "job_id": "greenhouse:jfrog:8169233",
       "location": "Tel Aviv/ Netanya, Israel",
-      "posted_at": "2026-12-10",
+      "posted_at": "2026-12-15",
       "source": "greenhouse",
       "title": "Senior Product Manager - Business Applications",
       "track": "hightech",
@@ -188,7 +188,7 @@
       "is_new": false,
       "job_id": "comeet:2EDEA12ED017688C7147B1A555DA2ED:63.D6B",
       "location": "Israel",
-      "posted_at": "2026-12-13",
+      "posted_at": "2026-12-15",
       "source": "comeet",
       "title": "Product Manager, Product-Led Growth",
       "track": "hightech",
@@ -272,7 +272,7 @@
       "is_new": false,
       "job_id": "comeet:63A255C63A63A18E831D063A31D063A1F22:1F.27D",
       "location": "Tel-Aviv",
-      "posted_at": "2026-12-15",
+      "posted_at": "2026-12-16",
       "source": "comeet",
       "title": "Product Manager",
       "track": "enterprise",
