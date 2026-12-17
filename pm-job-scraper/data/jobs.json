@@ -1,6 +1,6 @@
 {
   "count": 38,
-  "generated_at": "2026-12-17T11:23:35+00:00",
+  "generated_at": "2026-12-17T18:10:58+00:00",
   "jobs": [
     {
       "company": "Aidoc",
@@ -236,7 +236,7 @@
       "is_new": false,
       "job_id": "greenhouse:nice:5049440101",
       "location": "Israel - Raanana",
-      "posted_at": "2026-12-09",
+      "posted_at": "2026-12-17",
       "source": "greenhouse",
       "title": "AI Product Owner",
       "track": "hightech",
@@ -296,7 +296,7 @@
       "is_new": false,
       "job_id": "comeet:952413E0254895295253E295237EC53E2:CA.47A",
       "location": "Petah Tikva, Israel",
-      "posted_at": "2026-12-13",
+      "posted_at": "2026-12-17",
       "source": "comeet",
       "title": "Technical Program Manager",
       "track": "enterprise",
