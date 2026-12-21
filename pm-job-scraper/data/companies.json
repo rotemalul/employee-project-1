@@ -106,7 +106,7 @@
       "description": "פתרונות תשלומים חוצי-גבולות לעסקים ופרילנסרים",
       "error": false,
       "hq": "israel",
-      "jobs_count": 5,
+      "jobs_count": 6,
       "name": "Payoneer",
       "track": "hightech"
     },
@@ -1366,6 +1366,6 @@
     }
   ],
   "count": 124,
-  "generated_at": "2026-12-21T12:31:39+00:00",
+  "generated_at": "2026-12-21T21:25:07+00:00",
   "scanned_count": 93
 }

@@ -1,6 +1,6 @@
 {
-  "count": 39,
-  "generated_at": "2026-12-21T12:31:39+00:00",
+  "count": 40,
+  "generated_at": "2026-12-21T21:25:07+00:00",
   "jobs": [
     {
       "company": "Aidoc",
@@ -16,18 +16,6 @@
     },
     {
       "company": "AppsFlyer",
-      "first_seen": "2026-11-12",
-      "is_new": false,
-      "job_id": "greenhouse:appsflyer:8938973002",
-      "location": "Herzliya",
-      "posted_at": "2026-11-12",
-      "source": "greenhouse",
-      "title": "Senior Product Manager",
-      "track": "hightech",
-      "url": "https://careers.appsflyer.com/jobs/position/8938973002?gh_jid=8938973002"
-    },
-    {
-      "company": "AppsFlyer",
       "first_seen": "2026-12-14",
       "is_new": false,
       "job_id": "greenhouse:appsflyer:8985231002",
@@ -37,6 +25,18 @@
       "title": "Senior Product Manager",
       "track": "hightech",
       "url": "https://careers.appsflyer.com/jobs/position/8985231002?gh_jid=8985231002"
+    },
+    {
+      "company": "AppsFlyer",
+      "first_seen": "2026-11-12",
+      "is_new": false,
+      "job_id": "greenhouse:appsflyer:8938973002",
+      "location": "Herzliya",
+      "posted_at": "2026-11-12",
+      "source": "greenhouse",
+      "title": "Senior Product Manager",
+      "track": "hightech",
+      "url": "https://careers.appsflyer.com/jobs/position/8938973002?gh_jid=8938973002"
     },
     {
       "company": "Coralogix",
@@ -363,6 +363,18 @@
       "url": "https://www.payoneer.com/careers/position/3999096/?gh_jid=3999096"
     },
     {
+      "company": "Payoneer",
+      "first_seen": "2026-12-21",
+      "is_new": true,
+      "job_id": "greenhouse:payoneer:8487368",
+      "location": "Herzliya, Tel Aviv District, Israel",
+      "posted_at": "2026-12-21",
+      "source": "greenhouse",
+      "title": "Senior Product Manager – Salesforce / Growth",
+      "track": "hightech",
+      "url": "https://www.payoneer.com/careers/position/8487368/?gh_jid=8487368"
+    },
+    {
       "company": "Similarweb",
       "first_seen": "2026-10-12",
       "is_new": false,
@@ -377,7 +389,7 @@
     {
       "company": "Similarweb",
       "first_seen": "2026-12-21",
-      "is_new": true,
+      "is_new": false,
       "job_id": "greenhouse:similarweb:8505970",
       "location": "Tel Aviv-Yafo, Israel",
       "posted_at": "2026-12-21",
@@ -440,7 +452,7 @@
       "is_new": false,
       "job_id": "comeet:34110453411D4968234168209C31D49:10.430",
       "location": "Israel - Tel Aviv",
-      "posted_at": "2026-11-22",
+      "posted_at": "2026-12-21",
       "source": "comeet",
       "title": "Product Owner & Engineer",
       "track": "hightech",
@@ -464,7 +476,7 @@
       "is_new": false,
       "job_id": "comeet:6F329B2DE6379829B229B2037983E8B3E8B:25.575",
       "location": "Israel - Tel Aviv",
-      "posted_at": "2026-12-20",
+      "posted_at": "2026-12-21",
       "source": "comeet",
       "title": "Senior Product Manager",
       "track": "hightech",
