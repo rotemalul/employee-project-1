@@ -1,6 +1,6 @@
 {
-  "count": 38,
-  "generated_at": "2026-12-20T17:35:31+00:00",
+  "count": 39,
+  "generated_at": "2026-12-21T12:31:39+00:00",
   "jobs": [
     {
       "company": "Aidoc",
@@ -16,18 +16,6 @@
     },
     {
       "company": "AppsFlyer",
-      "first_seen": "2026-12-14",
-      "is_new": false,
-      "job_id": "greenhouse:appsflyer:8985231002",
-      "location": "Herzliya",
-      "posted_at": "2026-12-14",
-      "source": "greenhouse",
-      "title": "Senior Product Manager",
-      "track": "hightech",
-      "url": "https://careers.appsflyer.com/jobs/position/8985231002?gh_jid=8985231002"
-    },
-    {
-      "company": "AppsFlyer",
       "first_seen": "2026-11-12",
       "is_new": false,
       "job_id": "greenhouse:appsflyer:8938973002",
@@ -37,6 +25,18 @@
       "title": "Senior Product Manager",
       "track": "hightech",
       "url": "https://careers.appsflyer.com/jobs/position/8938973002?gh_jid=8938973002"
+    },
+    {
+      "company": "AppsFlyer",
+      "first_seen": "2026-12-14",
+      "is_new": false,
+      "job_id": "greenhouse:appsflyer:8985231002",
+      "location": "Herzliya",
+      "posted_at": "2026-12-14",
+      "source": "greenhouse",
+      "title": "Senior Product Manager",
+      "track": "hightech",
+      "url": "https://careers.appsflyer.com/jobs/position/8985231002?gh_jid=8985231002"
     },
     {
       "company": "Coralogix",
@@ -128,7 +128,7 @@
       "is_new": false,
       "job_id": "comeet:7392B5615AB1CE42B5615AB328F039C81CE4:23.67A",
       "location": "Ramat Gan",
-      "posted_at": "2026-12-08",
+      "posted_at": "2026-12-21",
       "source": "comeet",
       "title": "Senior AI Product Manager",
       "track": "hightech",
@@ -188,7 +188,7 @@
       "is_new": false,
       "job_id": "comeet:2EDEA12ED017688C7147B1A555DA2ED:63.D6B",
       "location": "Israel",
-      "posted_at": "2026-12-20",
+      "posted_at": "2026-12-21",
       "source": "comeet",
       "title": "Product Manager, Product-Led Growth",
       "track": "hightech",
@@ -224,7 +224,7 @@
       "is_new": false,
       "job_id": "comeet:319F7D319C641BE11BE131963231915AF:AC.478",
       "location": "Israel",
-      "posted_at": "2026-12-20",
+      "posted_at": "2026-12-21",
       "source": "comeet",
       "title": "Product Manager – Unattended Retail",
       "track": "hightech",
@@ -272,7 +272,7 @@
       "is_new": false,
       "job_id": "comeet:63A255C63A63A18E831D063A31D063A1F22:2B.47D",
       "location": "Tel-Aviv",
-      "posted_at": "2026-12-20",
+      "posted_at": "2026-12-21",
       "source": "comeet",
       "title": "Marketing Automation & GTM Specialist",
       "track": "enterprise",
@@ -332,7 +332,7 @@
       "is_new": false,
       "job_id": "greenhouse:payoneer:8258564",
       "location": "Herzliya, Tel Aviv District, Israel",
-      "posted_at": "2026-12-08",
+      "posted_at": "2026-12-21",
       "source": "greenhouse",
       "title": "Senior Data Product Manager - Temp position",
       "track": "hightech",
@@ -376,6 +376,18 @@
     },
     {
       "company": "Similarweb",
+      "first_seen": "2026-12-21",
+      "is_new": true,
+      "job_id": "greenhouse:similarweb:8505970",
+      "location": "Tel Aviv-Yafo, Israel",
+      "posted_at": "2026-12-21",
+      "source": "greenhouse",
+      "title": "Senior Data Product Manager",
+      "track": "hightech",
+      "url": "https://job-boards.greenhouse.io/similarweb/jobs/8505970"
+    },
+    {
+      "company": "Similarweb",
       "first_seen": "2026-10-14",
       "is_new": false,
       "job_id": "greenhouse:similarweb:8281070",
@@ -392,7 +404,7 @@
       "is_new": false,
       "job_id": "greenhouse:taboola:8414090",
       "location": "Tel Aviv, Israel",
-      "posted_at": "2026-12-16",
+      "posted_at": "2026-12-21",
       "source": "greenhouse",
       "title": "Head of Product -Taboola News",
       "track": "hightech",
@@ -459,5 +471,5 @@
       "url": "https://www.comeet.com/jobs/wiliot/F6.003/senior-product-manager/25.575"
     }
   ],
-  "new_count": 0
+  "new_count": 1
 }
