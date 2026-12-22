@@ -1,6 +1,6 @@
 {
-  "count": 39,
-  "generated_at": "2026-12-22T12:22:19+00:00",
+  "count": 40,
+  "generated_at": "2026-12-22T19:47:09+00:00",
   "jobs": [
     {
       "company": "Aidoc",
@@ -16,18 +16,6 @@
     },
     {
       "company": "AppsFlyer",
-      "first_seen": "2026-12-14",
-      "is_new": false,
-      "job_id": "greenhouse:appsflyer:8985231002",
-      "location": "Herzliya",
-      "posted_at": "2026-12-14",
-      "source": "greenhouse",
-      "title": "Senior Product Manager",
-      "track": "hightech",
-      "url": "https://careers.appsflyer.com/jobs/position/8985231002?gh_jid=8985231002"
-    },
-    {
-      "company": "AppsFlyer",
       "first_seen": "2026-11-12",
       "is_new": false,
       "job_id": "greenhouse:appsflyer:8938973002",
@@ -39,12 +27,24 @@
       "url": "https://careers.appsflyer.com/jobs/position/8938973002?gh_jid=8938973002"
     },
     {
+      "company": "AppsFlyer",
+      "first_seen": "2026-12-14",
+      "is_new": false,
+      "job_id": "greenhouse:appsflyer:8985231002",
+      "location": "Herzliya",
+      "posted_at": "2026-12-14",
+      "source": "greenhouse",
+      "title": "Senior Product Manager",
+      "track": "hightech",
+      "url": "https://careers.appsflyer.com/jobs/position/8985231002?gh_jid=8985231002"
+    },
+    {
       "company": "Coralogix",
       "first_seen": "2026-08-04",
       "is_new": false,
       "job_id": "comeet:604241801E141E1460430200604604:85.F67",
       "location": "Ramat Gan, Israel",
-      "posted_at": "2026-12-20",
+      "posted_at": "2026-12-22",
       "source": "comeet",
       "title": "Senior Product Manager",
       "track": "hightech",
@@ -181,6 +181,18 @@
       "title": "Product Manager, Product-Led Growth",
       "track": "hightech",
       "url": "https://www.comeet.com/jobs/kaltura/E2.00D/product-manager-product-led-growth/63.D6B"
+    },
+    {
+      "company": "Navan",
+      "first_seen": "2026-12-22",
+      "is_new": true,
+      "job_id": "greenhouse:tripactions:8468674",
+      "location": "Tel-Aviv, Israel",
+      "posted_at": "2026-12-22",
+      "source": "greenhouse",
+      "title": "Senior Product Manager",
+      "track": "hightech",
+      "url": "https://navan.com/careers/openings?gh_jid=8468674"
     },
     {
       "company": "Navan",
@@ -471,5 +483,5 @@
       "url": "https://www.comeet.com/jobs/wiliot/F6.003/senior-product-manager/25.575"
     }
   ],
-  "new_count": 0
+  "new_count": 1
 }

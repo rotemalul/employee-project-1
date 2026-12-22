@@ -1041,7 +1041,7 @@
       "description": "ניהול נסיעות והוצאות עסקיות (מרכז פיתוח בישראל)",
       "error": false,
       "hq": "israel",
-      "jobs_count": 2,
+      "jobs_count": 3,
       "name": "Navan",
       "track": "hightech"
     },
@@ -1366,6 +1366,6 @@
     }
   ],
   "count": 124,
-  "generated_at": "2026-12-22T12:22:19+00:00",
+  "generated_at": "2026-12-22T19:47:09+00:00",
   "scanned_count": 93
 }
