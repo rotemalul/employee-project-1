@@ -1,6 +1,6 @@
 {
   "count": 40,
-  "generated_at": "2026-12-23T11:58:21+00:00",
+  "generated_at": "2026-12-23T19:26:10+00:00",
   "jobs": [
     {
       "company": "Aidoc",
@@ -16,18 +16,6 @@
     },
     {
       "company": "AppsFlyer",
-      "first_seen": "2026-11-12",
-      "is_new": false,
-      "job_id": "greenhouse:appsflyer:8938973002",
-      "location": "Herzliya",
-      "posted_at": "2026-11-12",
-      "source": "greenhouse",
-      "title": "Senior Product Manager",
-      "track": "hightech",
-      "url": "https://careers.appsflyer.com/jobs/position/8938973002?gh_jid=8938973002"
-    },
-    {
-      "company": "AppsFlyer",
       "first_seen": "2026-12-14",
       "is_new": false,
       "job_id": "greenhouse:appsflyer:8985231002",
@@ -37,6 +25,18 @@
       "title": "Senior Product Manager",
       "track": "hightech",
       "url": "https://careers.appsflyer.com/jobs/position/8985231002?gh_jid=8985231002"
+    },
+    {
+      "company": "AppsFlyer",
+      "first_seen": "2026-11-12",
+      "is_new": false,
+      "job_id": "greenhouse:appsflyer:8938973002",
+      "location": "Herzliya",
+      "posted_at": "2026-11-12",
+      "source": "greenhouse",
+      "title": "Senior Product Manager",
+      "track": "hightech",
+      "url": "https://careers.appsflyer.com/jobs/position/8938973002?gh_jid=8938973002"
     },
     {
       "company": "Coralogix",
