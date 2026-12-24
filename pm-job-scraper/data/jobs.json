@@ -1,6 +1,6 @@
 {
-  "count": 40,
-  "generated_at": "2026-12-23T19:26:10+00:00",
+  "count": 39,
+  "generated_at": "2026-12-24T12:06:23+00:00",
   "jobs": [
     {
       "company": "Aidoc",
@@ -16,18 +16,6 @@
     },
     {
       "company": "AppsFlyer",
-      "first_seen": "2026-12-14",
-      "is_new": false,
-      "job_id": "greenhouse:appsflyer:8985231002",
-      "location": "Herzliya",
-      "posted_at": "2026-12-14",
-      "source": "greenhouse",
-      "title": "Senior Product Manager",
-      "track": "hightech",
-      "url": "https://careers.appsflyer.com/jobs/position/8985231002?gh_jid=8985231002"
-    },
-    {
-      "company": "AppsFlyer",
       "first_seen": "2026-11-12",
       "is_new": false,
       "job_id": "greenhouse:appsflyer:8938973002",
@@ -37,6 +25,18 @@
       "title": "Senior Product Manager",
       "track": "hightech",
       "url": "https://careers.appsflyer.com/jobs/position/8938973002?gh_jid=8938973002"
+    },
+    {
+      "company": "AppsFlyer",
+      "first_seen": "2026-12-14",
+      "is_new": false,
+      "job_id": "greenhouse:appsflyer:8985231002",
+      "location": "Herzliya",
+      "posted_at": "2026-12-14",
+      "source": "greenhouse",
+      "title": "Senior Product Manager",
+      "track": "hightech",
+      "url": "https://careers.appsflyer.com/jobs/position/8985231002?gh_jid=8985231002"
     },
     {
       "company": "Coralogix",
@@ -176,7 +176,7 @@
       "is_new": false,
       "job_id": "comeet:2EDEA12ED017688C7147B1A555DA2ED:63.D6B",
       "location": "Israel",
-      "posted_at": "2026-12-23",
+      "posted_at": "2026-12-24",
       "source": "comeet",
       "title": "Product Manager, Product-Led Growth",
       "track": "hightech",
@@ -188,7 +188,7 @@
       "is_new": false,
       "job_id": "greenhouse:tripactions:8468674",
       "location": "Tel-Aviv, Israel",
-      "posted_at": "2026-12-22",
+      "posted_at": "2026-12-23",
       "source": "greenhouse",
       "title": "Senior Product Manager",
       "track": "hightech",
@@ -200,7 +200,7 @@
       "is_new": false,
       "job_id": "greenhouse:tripactions:8160539",
       "location": "Tel-Aviv, Israel",
-      "posted_at": "2026-12-08",
+      "posted_at": "2026-12-23",
       "source": "greenhouse",
       "title": "Senior Product Manager - AVA Channels",
       "track": "hightech",
@@ -212,7 +212,7 @@
       "is_new": false,
       "job_id": "greenhouse:tripactions:8314104",
       "location": "Tel-Aviv, Israel",
-      "posted_at": "2026-11-18",
+      "posted_at": "2026-12-23",
       "source": "greenhouse",
       "title": "Senior Product Manager, Traveler Support & Trip Management",
       "track": "hightech",
@@ -272,7 +272,7 @@
       "is_new": false,
       "job_id": "comeet:63A255C63A63A18E831D063A31D063A1F22:2B.47D",
       "location": "Tel-Aviv",
-      "posted_at": "2026-12-23",
+      "posted_at": "2026-12-24",
       "source": "comeet",
       "title": "Marketing Automation & GTM Specialist",
       "track": "enterprise",
@@ -459,24 +459,12 @@
       "url": "https://www.comeet.com/jobs/vastdata/43.001/product-owner--engineer/10.430"
     },
     {
-      "company": "WalkMe",
-      "first_seen": "2026-11-14",
-      "is_new": false,
-      "job_id": "lever:walkme:c810c5c9-e9c7-4b01-a361-e9034997de7d",
-      "location": "Tel Aviv",
-      "posted_at": "2026-11-13",
-      "source": "lever",
-      "title": "Product Manager",
-      "track": "hightech",
-      "url": "https://jobs.lever.co/walkme/c810c5c9-e9c7-4b01-a361-e9034997de7d"
-    },
-    {
       "company": "Wiliot",
       "first_seen": "2026-11-16",
       "is_new": false,
       "job_id": "comeet:6F329B2DE6379829B229B2037983E8B3E8B:25.575",
       "location": "Israel - Tel Aviv",
-      "posted_at": "2026-12-23",
+      "posted_at": "2026-12-24",
       "source": "comeet",
       "title": "Senior Product Manager",
       "track": "hightech",

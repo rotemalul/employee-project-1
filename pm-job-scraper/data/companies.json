@@ -27,9 +27,9 @@
       "careers_url": "https://www.walkme.com/careers/",
       "category": "saas",
       "description": "פלטפורמת Digital Adoption להדרכת משתמשים בתוך תוכנה",
-      "error": false,
+      "error": true,
       "hq": "israel",
-      "jobs_count": 1,
+      "jobs_count": 0,
       "name": "WalkMe",
       "track": "hightech"
     },
@@ -1366,6 +1366,6 @@
     }
   ],
   "count": 124,
-  "generated_at": "2026-12-23T19:26:10+00:00",
+  "generated_at": "2026-12-24T12:06:23+00:00",
   "scanned_count": 93
 }
