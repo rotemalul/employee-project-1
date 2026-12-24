@@ -27,9 +27,9 @@
       "careers_url": "https://www.walkme.com/careers/",
       "category": "saas",
       "description": "פלטפורמת Digital Adoption להדרכת משתמשים בתוך תוכנה",
-      "error": true,
+      "error": false,
       "hq": "israel",
-      "jobs_count": 0,
+      "jobs_count": 1,
       "name": "WalkMe",
       "track": "hightech"
     },
@@ -808,7 +808,7 @@
       "careers_url": "https://www.sciplay.com/careers/",
       "category": "gaming",
       "description": "משחקי קזינו חברתיים למובייל",
-      "error": true,
+      "error": false,
       "hq": "israel",
       "jobs_count": 0,
       "name": "SciPlay",
@@ -1305,7 +1305,7 @@
       "description": "הבנק הדיגיטלי הראשון בישראל",
       "error": false,
       "hq": "israel",
-      "jobs_count": 1,
+      "jobs_count": 2,
       "name": "ONE ZERO",
       "track": "enterprise"
     },
@@ -1366,6 +1366,6 @@
     }
   ],
   "count": 124,
-  "generated_at": "2026-12-24T12:06:23+00:00",
+  "generated_at": "2026-12-24T19:21:40+00:00",
   "scanned_count": 93
 }

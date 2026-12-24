@@ -1,6 +1,6 @@
 {
-  "count": 39,
-  "generated_at": "2026-12-24T12:06:23+00:00",
+  "count": 41,
+  "generated_at": "2026-12-24T19:21:40+00:00",
   "jobs": [
     {
       "company": "Aidoc",
@@ -279,6 +279,18 @@
       "url": "https://www.comeet.com/jobs/onezerobank/36.00A/marketing-automation--gtm-specialist/2B.47D"
     },
     {
+      "company": "ONE ZERO",
+      "first_seen": "2026-09-22",
+      "is_new": false,
+      "job_id": "comeet:63A255C63A63A18E831D063A31D063A1F22:1F.27D",
+      "location": "Tel-Aviv",
+      "posted_at": "2026-12-24",
+      "source": "comeet",
+      "title": "Product Manager",
+      "track": "enterprise",
+      "url": "https://www.comeet.com/jobs/onezerobank/36.00A/product-manager/1F.27D"
+    },
+    {
       "company": "Pango",
       "first_seen": "2026-11-09",
       "is_new": false,
@@ -416,7 +428,7 @@
       "is_new": false,
       "job_id": "greenhouse:taboola:8414090",
       "location": "Tel Aviv, Israel",
-      "posted_at": "2026-12-23",
+      "posted_at": "2026-12-24",
       "source": "greenhouse",
       "title": "Head of Product -Taboola News",
       "track": "hightech",
@@ -457,6 +469,18 @@
       "title": "Product Owner & Engineer",
       "track": "hightech",
       "url": "https://www.comeet.com/jobs/vastdata/43.001/product-owner--engineer/10.430"
+    },
+    {
+      "company": "WalkMe",
+      "first_seen": "2026-11-14",
+      "is_new": false,
+      "job_id": "lever:walkme:c810c5c9-e9c7-4b01-a361-e9034997de7d",
+      "location": "Tel Aviv",
+      "posted_at": "2026-11-13",
+      "source": "lever",
+      "title": "Product Manager",
+      "track": "hightech",
+      "url": "https://jobs.lever.co/walkme/c810c5c9-e9c7-4b01-a361-e9034997de7d"
     },
     {
       "company": "Wiliot",
