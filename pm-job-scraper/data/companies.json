@@ -456,7 +456,7 @@
       "careers_url": "https://www.explorium.ai/careers/",
       "category": "data",
       "description": "פלטפורמת דאטה חיצונית להעשרה ו-ML",
-      "error": false,
+      "error": true,
       "hq": "israel",
       "jobs_count": 0,
       "name": "Explorium",
@@ -997,7 +997,7 @@
       "description": "תוכנת ארגון לחוויית לקוח ומרכזי שירות",
       "error": false,
       "hq": "israel",
-      "jobs_count": 3,
+      "jobs_count": 2,
       "name": "NICE",
       "track": "hightech"
     },
@@ -1305,7 +1305,7 @@
       "description": "הבנק הדיגיטלי הראשון בישראל",
       "error": false,
       "hq": "israel",
-      "jobs_count": 2,
+      "jobs_count": 1,
       "name": "ONE ZERO",
       "track": "enterprise"
     },
@@ -1327,7 +1327,7 @@
       "description": "זרוע פינטק/דיגיטל מבית בנק לאומי",
       "error": false,
       "hq": "israel",
-      "jobs_count": 0,
+      "jobs_count": 1,
       "name": "Finubit",
       "track": "enterprise"
     },
@@ -1366,6 +1366,6 @@
     }
   ],
   "count": 124,
-  "generated_at": "2026-12-27T18:19:30+00:00",
+  "generated_at": "2026-12-28T13:51:57+00:00",
   "scanned_count": 93
 }
