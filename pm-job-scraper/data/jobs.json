@@ -1,6 +1,6 @@
 {
   "count": 40,
-  "generated_at": "2026-12-28T13:51:57+00:00",
+  "generated_at": "2026-12-28T23:09:22+00:00",
   "jobs": [
     {
       "company": "Aidoc",
@@ -16,18 +16,6 @@
     },
     {
       "company": "AppsFlyer",
-      "first_seen": "2026-11-12",
-      "is_new": false,
-      "job_id": "greenhouse:appsflyer:8938973002",
-      "location": "Herzliya",
-      "posted_at": "2026-11-12",
-      "source": "greenhouse",
-      "title": "Senior Product Manager",
-      "track": "hightech",
-      "url": "https://careers.appsflyer.com/jobs/position/8938973002?gh_jid=8938973002"
-    },
-    {
-      "company": "AppsFlyer",
       "first_seen": "2026-12-14",
       "is_new": false,
       "job_id": "greenhouse:appsflyer:8985231002",
@@ -37,6 +25,18 @@
       "title": "Senior Product Manager",
       "track": "hightech",
       "url": "https://careers.appsflyer.com/jobs/position/8985231002?gh_jid=8985231002"
+    },
+    {
+      "company": "AppsFlyer",
+      "first_seen": "2026-11-12",
+      "is_new": false,
+      "job_id": "greenhouse:appsflyer:8938973002",
+      "location": "Herzliya",
+      "posted_at": "2026-11-12",
+      "source": "greenhouse",
+      "title": "Senior Product Manager",
+      "track": "hightech",
+      "url": "https://careers.appsflyer.com/jobs/position/8938973002?gh_jid=8938973002"
     },
     {
       "company": "Coralogix",
@@ -89,7 +89,7 @@
     {
       "company": "Finubit",
       "first_seen": "2026-12-28",
-      "is_new": true,
+      "is_new": false,
       "job_id": "comeet:9A2436E9A2436E1CE61CE639CC1CE626884D10:4D.E4A",
       "location": "Tel Aviv",
       "posted_at": "2026-12-28",
@@ -236,7 +236,7 @@
       "is_new": false,
       "job_id": "comeet:319F7D319C641BE11BE131963231915AF:AC.478",
       "location": "Israel",
-      "posted_at": "2026-12-27",
+      "posted_at": "2026-12-28",
       "source": "comeet",
       "title": "Product Manager – Unattended Retail",
       "track": "hightech",
@@ -483,5 +483,5 @@
       "url": "https://www.comeet.com/jobs/wiliot/F6.003/senior-product-manager/25.575"
     }
   ],
-  "new_count": 1
+  "new_count": 0
 }
