@@ -1,6 +1,6 @@
 {
-  "count": 39,
-  "generated_at": "2026-12-30T20:00:31+00:00",
+  "count": 40,
+  "generated_at": "2026-12-31T12:51:13+00:00",
   "jobs": [
     {
       "company": "Aidoc",
@@ -44,7 +44,7 @@
       "is_new": false,
       "job_id": "comeet:604241801E141E1460430200604604:85.F67",
       "location": "Ramat Gan, Israel",
-      "posted_at": "2026-12-30",
+      "posted_at": "2026-12-31",
       "source": "comeet",
       "title": "Senior Product Manager",
       "track": "hightech",
@@ -188,7 +188,7 @@
       "is_new": false,
       "job_id": "comeet:2EDEA12ED017688C7147B1A555DA2ED:63.D6B",
       "location": "Israel",
-      "posted_at": "2026-12-30",
+      "posted_at": "2026-12-31",
       "source": "comeet",
       "title": "Product Manager, Product-Led Growth",
       "track": "hightech",
@@ -236,7 +236,7 @@
       "is_new": false,
       "job_id": "comeet:319F7D319C641BE11BE131963231915AF:AC.478",
       "location": "Israel",
-      "posted_at": "2026-12-29",
+      "posted_at": "2026-12-31",
       "source": "comeet",
       "title": "Product Manager – Unattended Retail",
       "track": "hightech",
@@ -265,6 +265,18 @@
       "title": "Senior Product Manager, Feedback Intelligence",
       "track": "hightech",
       "url": "https://boards.eu.greenhouse.io/nice/jobs/5080244101?gh_jid=5080244101"
+    },
+    {
+      "company": "ONE ZERO",
+      "first_seen": "2026-12-31",
+      "is_new": true,
+      "job_id": "comeet:63A255C63A63A18E831D063A31D063A1F22:0A.773",
+      "location": "Tel-Aviv",
+      "posted_at": "2026-12-31",
+      "source": "comeet",
+      "title": "Marketing Automation Specialist (Maternity Cover)",
+      "track": "enterprise",
+      "url": "https://www.comeet.com/jobs/onezerobank/36.00A/marketing-automation-specialist-maternity-cover/0A.773"
     },
     {
       "company": "Pango",
@@ -464,12 +476,12 @@
       "is_new": false,
       "job_id": "comeet:6F329B2DE6379829B229B2037983E8B3E8B:25.575",
       "location": "Israel - Tel Aviv",
-      "posted_at": "2026-12-27",
+      "posted_at": "2026-12-31",
       "source": "comeet",
       "title": "Senior Product Manager",
       "track": "hightech",
       "url": "https://www.comeet.com/jobs/wiliot/F6.003/senior-product-manager/25.575"
     }
   ],
-  "new_count": 0
+  "new_count": 1
 }
