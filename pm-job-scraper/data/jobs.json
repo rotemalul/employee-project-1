@@ -1,6 +1,6 @@
 {
   "count": 40,
-  "generated_at": "2026-12-31T12:51:13+00:00",
+  "generated_at": "2026-12-31T20:22:02+00:00",
   "jobs": [
     {
       "company": "Aidoc",
@@ -80,7 +80,7 @@
       "is_new": false,
       "job_id": "comeet:2769D81626762C4E762762C4EC4E1626:6E.477",
       "location": "Tel Aviv- Toha",
-      "posted_at": "2026-12-21",
+      "posted_at": "2026-12-31",
       "source": "comeet",
       "title": "Senior Product Manager, AI Factories Provisioning and Orchestration",
       "track": "hightech",
@@ -269,7 +269,7 @@
     {
       "company": "ONE ZERO",
       "first_seen": "2026-12-31",
-      "is_new": true,
+      "is_new": false,
       "job_id": "comeet:63A255C63A63A18E831D063A31D063A1F22:0A.773",
       "location": "Tel-Aviv",
       "posted_at": "2026-12-31",
@@ -483,5 +483,5 @@
       "url": "https://www.comeet.com/jobs/wiliot/F6.003/senior-product-manager/25.575"
     }
   ],
-  "new_count": 1
+  "new_count": 0
 }
