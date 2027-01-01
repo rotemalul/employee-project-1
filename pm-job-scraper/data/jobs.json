@@ -1,6 +1,6 @@
 {
   "count": 40,
-  "generated_at": "2027-01-01T13:21:14+00:00",
+  "generated_at": "2027-01-01T20:38:57+00:00",
   "jobs": [
     {
       "company": "Aidoc",
@@ -272,7 +272,7 @@
       "is_new": false,
       "job_id": "comeet:63A255C63A63A18E831D063A31D063A1F22:0A.773",
       "location": "Tel-Aviv",
-      "posted_at": "2026-12-31",
+      "posted_at": "2027-01-01",
       "source": "comeet",
       "title": "Marketing Automation Specialist (Maternity Cover)",
       "track": "enterprise",
